@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<e107Plugin name="MAVEX CAPTCHA" lan="LAN_PLUGIN_MAVEX_CAPTCHA_NAME" version="0.3.11" date="2026-12-23" compatibility="2.0" installRequired="true">
+  <author name="MAVEX Table Tennis Hall" url="https://mavexterem.hu" />
+  <summary lan="LAN_PLUGIN_MAVEX_CAPTCHA_SUMMARY">Six-character text CAPTCHA with optional 3x3 image-selection mode for e107.</summary>
+  <description lan="LAN_PLUGIN_MAVEX_CAPTCHA_DESCRIPTION">A compact, server-rendered six-character CAPTCHA image by default, with optional 3x3 image selection, integrated through e107 secure_image override hooks.</description>
+  <category>security</category>
+  <adminLinks>
+    <link url="admin_config.php" description="LAN_PLUGIN_MAVEX_CAPTCHA_ADMIN" primary="true">LAN_PLUGIN_MAVEX_CAPTCHA_ADMIN</link>
+  </adminLinks>
+  <pluginPrefs>
+    <pref name="enabled">1</pref>
+    <pref name="captcha_type">text</pref>
+    <pref name="verify_ip">1</pref>
+    <pref name="challenge_ttl">600</pref>
+  </pluginPrefs>
+</e107Plugin>

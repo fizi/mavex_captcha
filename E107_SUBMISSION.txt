@@ -1,0 +1,19 @@
+Plugin name: MAVEX CAPTCHA
+Version: 0.3.11
+Category: Security
+Compatible CMS: e107 2.4.x
+Author: MAVEX Table Tennis Hall
+Website: https://mavexterem.hu
+
+Short description:
+CAPTCHA protection for e107 with a compact six-character text challenge and an optional 3x3 image-selection mode. Includes Hungarian and English language files.
+
+Full description:
+MAVEX CAPTCHA integrates with e107 secure_image handling to protect registration, user login, administrator login and forgotten-password forms. The default mode displays a compact server-generated six-character, case-sensitive text CAPTCHA with a refresh action. An optional 3x3 image-selection challenge is also available. The plugin includes a native e107 administration page, configurable image-challenge instruction and status text colors, Hungarian and English translations, challenge expiry and single-use verification. It does not require modifications to e107 core files or the active theme.
+
+Requirements:
+- e107 CMS 2.4.x
+- PHP GD extension with FreeType support for text CAPTCHA image generation
+
+Release notes:
+Version 0.3.11 includes the completed Hungarian and English language files, consolidated responsive grid CSS selectors, and corrected cleanup documentation. Earlier project testing covered registration, normal login, administrator login and forgotten-password forms in Hungarian and English.
